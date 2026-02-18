@@ -1,0 +1,290 @@
+{
+  "nodes": [
+    {
+      "id": "NSCLC",
+      "label": "Non-Small Cell Lung Cancer",
+      "type": "disease",
+      "group": "cancer"
+    },
+    {
+      "id": "Method_ctDNA",
+      "label": "Liquid Biopsy (ctDNA)",
+      "type": "method",
+      "group": "technology"
+    },
+    {
+      "id": "Method_NGS",
+      "label": "Next-Generation Sequencing (NGS)",
+      "type": "method",
+      "group": "technology"
+    },
+    {
+      "id": "Method_Methylation",
+      "label": "Methylation Assay (PCR/Seq)",
+      "type": "method",
+      "group": "technology"
+    },
+    {
+      "id": "Biomarker_EGFR_L858R",
+      "label": "EGFR L858R",
+      "type": "biomarker",
+      "biomarker_type": "Diagnostic/Prognostic",
+      "variant": "L858R Mutation",
+      "associated_method": "ctDNA / ddPCR"
+    },
+    {
+      "id": "Biomarker_EGFR_T790M",
+      "label": "EGFR T790M",
+      "type": "biomarker",
+      "biomarker_type": "Predictive/Response",
+      "variant": "T790M Mutation",
+      "associated_method": "ctDNA / Plasma Testing"
+    },
+    {
+      "id": "Biomarker_MGMT",
+      "label": "MGMT Promoter Methylation",
+      "type": "biomarker",
+      "biomarker_type": "Prognostic/Predictive",
+      "variant": "Promoter Methylation",
+      "associated_method": "Methylation Assay"
+    },
+    {
+      "id": "Biomarker_MSI_H",
+      "label": "MSI-H (Microsatellite Instability)",
+      "type": "biomarker",
+      "biomarker_type": "Diagnostic/Prognostic",
+      "variant": "MSI-H / dMMR",
+      "associated_method": "NGS / IHC"
+    },
+    {
+      "id": "Biomarker_FGFR2",
+      "label": "FGFR2 Fusion",
+      "type": "biomarker",
+      "biomarker_type": "Diagnostic/Response (Resistance)",
+      "variant": "FGFR2 Fusion",
+      "associated_method": "NGS / ctDNA Profiling"
+    },
+    {
+      "id": "Trial_NCT02736513",
+      "label": "NCT02736513: AZD9291 (Tagrisso) Intracranial Activity",
+      "type": "clinical_trial",
+      "phase": "Phase 2",
+      "status": "Unknown",
+      "location": "Israel",
+      "link": "https://clinicaltrials.gov/study/NCT02736513"
+    },
+    {
+      "id": "Trial_NCT02811354",
+      "label": "NCT02811354: AZD9291 in T790M+ Plasma ctDNA",
+      "type": "clinical_trial",
+      "phase": "Phase 2",
+      "status": "Unknown",
+      "location": "Hong Kong",
+      "link": "https://clinicaltrials.gov/study/NCT02811354"
+    },
+    {
+      "id": "Trial_NCT06020989",
+      "label": "NCT06020989: Lazertinib + Chemo in ctDNA+",
+      "type": "clinical_trial",
+      "phase": "Phase 2",
+      "status": "Recruiting",
+      "location": "South Korea",
+      "link": "https://clinicaltrials.gov/study/NCT06020989"
+    },
+    {
+      "id": "Trial_NCT02997501",
+      "label": "NCT02997501: Plasma Testing Validation",
+      "type": "clinical_trial",
+      "phase": "Phase 3",
+      "status": "Completed",
+      "location": "China",
+      "link": "https://clinicaltrials.gov/study/NCT02997501"
+    },
+    {
+      "id": "Trial_NCT02769286",
+      "label": "NCT02769286: Osimertinib in ctDNA+",
+      "type": "clinical_trial",
+      "phase": "Phase 2",
+      "status": "Completed",
+      "location": "South Korea",
+      "link": "https://clinicaltrials.gov/study/NCT02769286"
+    },
+    {
+      "id": "Trial_NCT03516214",
+      "label": "NCT03516214: EGF816 + Trametinib",
+      "type": "clinical_trial",
+      "phase": "Phase 1",
+      "status": "Completed",
+      "location": "Germany",
+      "link": "https://clinicaltrials.gov/study/NCT03516214"
+    },
+    {
+      "id": "Trial_NCT00385398",
+      "label": "NCT00385398: SRS + Temozolomide + Erlotinib",
+      "type": "clinical_trial",
+      "phase": "Phase 2",
+      "status": "Withdrawn",
+      "location": "Unknown",
+      "link": "https://clinicaltrials.gov/study/NCT00385398"
+    },
+    {
+      "id": "Trial_NCT02477813",
+      "label": "NCT02477813: Temozolomide in SCLC with MGMT",
+      "type": "clinical_trial",
+      "phase": "Phase 2",
+      "status": "Terminated",
+      "location": "Italy",
+      "link": "https://clinicaltrials.gov/study/NCT02477813"
+    },
+    {
+      "id": "Trial_NCT04591431",
+      "label": "NCT04591431: Rome Trial (Histology to Target)",
+      "type": "clinical_trial",
+      "phase": "Phase 2",
+      "status": "Unknown",
+      "location": "Italy",
+      "link": "https://clinicaltrials.gov/study/NCT04591431"
+    },
+    {
+      "id": "Paper_PMID38942080",
+      "label": "PMID 38942080: Amivantamab + Lazertinib (MARIPOSA)",
+      "type": "publication",
+      "journal": "Annals of Oncology",
+      "year": "2024",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/38942080/"
+    },
+    {
+      "id": "Paper_PMID34453867",
+      "label": "PMID 34453867: EGFR Transcription in ctDNA (cfChIP)",
+      "type": "publication",
+      "journal": "Molecular Oncology",
+      "year": "2021",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/34453867/"
+    },
+    {
+      "id": "Paper_PMID34294857",
+      "label": "PMID 34294857: NOIR-SS vs ddPCR for L858R",
+      "type": "publication",
+      "journal": "Scientific Reports",
+      "year": "2021",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/34294857/"
+    },
+    {
+      "id": "Paper_PMID28002980",
+      "label": "PMID 28002980: Targeting T790M",
+      "type": "publication",
+      "journal": "Expert Opinion on Therapeutic Targets",
+      "year": "2017",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/28002980/"
+    },
+    {
+      "id": "Paper_PMID27885838",
+      "label": "PMID 27885838: Osimertinib Review",
+      "type": "publication",
+      "journal": "Expert Review of Clinical Pharmacology",
+      "year": "2017",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/27885838/"
+    },
+    {
+      "id": "Paper_PMID28642172",
+      "label": "PMID 28642172: ctDNA Platforms & Outcomes",
+      "type": "publication",
+      "journal": "Cancer Letters",
+      "year": "2017",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/28642172/"
+    },
+    {
+      "id": "Paper_PMID31202904",
+      "label": "PMID 31202904: Gene promoter methylation umbrella review",
+      "type": "publication",
+      "journal": "Gene",
+      "year": "2019",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/31202904/"
+    },
+    {
+      "id": "Paper_PMID34651448",
+      "label": "PMID 34651448: MGMT methylation meta-analysis",
+      "type": "publication",
+      "journal": "Thoracic Cancer",
+      "year": "2021",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/34651448/"
+    },
+    {
+      "id": "Paper_PMID26617891",
+      "label": "PMID 26617891: Prognostic value of MGMT methylation",
+      "type": "publication",
+      "journal": "Intl Journal of Clinical/Exp Pathology",
+      "year": "2015",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/26617891/"
+    },
+    {
+      "id": "Paper_PMID35486650",
+      "label": "PMID 35486650: Amplicon-based NGS validation for ctDNA",
+      "type": "publication",
+      "journal": "PLoS One",
+      "year": "2022",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/35486650/"
+    },
+    {
+      "id": "Paper_PMID40673275",
+      "label": "PMID 40673275: ctDNA in Cholangiocarcinoma (Cross-Ref)",
+      "type": "publication",
+      "journal": "Frontiers in Cell/Dev Biology",
+      "year": "2025",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/40673275/"
+    },
+    {
+      "id": "Paper_PMID35566609",
+      "label": "PMID 35566609: FGFR2 Fusions as EGFR TKI Resistance",
+      "type": "publication",
+      "journal": "Journal of Clinical Medicine",
+      "year": "2022",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/35566609/"
+    },
+    {
+      "id": "Paper_PMID39507756",
+      "label": "PMID 39507756: Clinical Utility of ctDNA for Fusions",
+      "type": "publication",
+      "journal": "Frontiers in Oncology",
+      "year": "2024",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/39507756/"
+    }
+  ],
+  "links": [
+    { "source": "Biomarker_EGFR_L858R", "target": "NSCLC", "relation": "driver_mutation_in" },
+    { "source": "Biomarker_EGFR_L858R", "target": "Method_ctDNA", "relation": "detected_by" },
+    { "source": "Biomarker_EGFR_L858R", "target": "Trial_NCT02736513", "relation": "investigated_in_top_trial" },
+    { "source": "Biomarker_EGFR_L858R", "target": "Trial_NCT02811354", "relation": "investigated_in_trial" },
+    { "source": "Biomarker_EGFR_L858R", "target": "Trial_NCT06020989", "relation": "investigated_in_trial" },
+    { "source": "Biomarker_EGFR_L858R", "target": "Paper_PMID38942080", "relation": "validated_by_evidence" },
+    { "source": "Biomarker_EGFR_L858R", "target": "Paper_PMID34453867", "relation": "validated_by_evidence" },
+    { "source": "Biomarker_EGFR_L858R", "target": "Paper_PMID34294857", "relation": "validated_by_evidence" },
+
+    { "source": "Biomarker_EGFR_T790M", "target": "NSCLC", "relation": "resistance_mutation_in" },
+    { "source": "Biomarker_EGFR_T790M", "target": "Method_ctDNA", "relation": "detected_by" },
+    { "source": "Biomarker_EGFR_T790M", "target": "Trial_NCT02997501", "relation": "validated_in_trial" },
+    { "source": "Biomarker_EGFR_T790M", "target": "Trial_NCT02769286", "relation": "investigated_in_trial" },
+    { "source": "Biomarker_EGFR_T790M", "target": "Trial_NCT03516214", "relation": "investigated_in_trial" },
+    { "source": "Biomarker_EGFR_T790M", "target": "Paper_PMID28002980", "relation": "evidence_review" },
+    { "source": "Biomarker_EGFR_T790M", "target": "Paper_PMID27885838", "relation": "evidence_review" },
+    { "source": "Biomarker_EGFR_T790M", "target": "Paper_PMID28642172", "relation": "methodology_validation" },
+
+    { "source": "Biomarker_MGMT", "target": "NSCLC", "relation": "prognostic_marker_in" },
+    { "source": "Biomarker_MGMT", "target": "Method_Methylation", "relation": "detected_by" },
+    { "source": "Biomarker_MGMT", "target": "Trial_NCT00385398", "relation": "investigated_in_trial" },
+    { "source": "Biomarker_MGMT", "target": "Trial_NCT02477813", "relation": "investigated_in_trial" },
+    { "source": "Biomarker_MGMT", "target": "Paper_PMID31202904", "relation": "general_review_evidence" },
+    { "source": "Biomarker_MGMT", "target": "Paper_PMID34651448", "relation": "diagnostic_meta_analysis" },
+    { "source": "Biomarker_MGMT", "target": "Paper_PMID26617891", "relation": "prognostic_meta_analysis" },
+
+    { "source": "Biomarker_MSI_H", "target": "Method_NGS", "relation": "detected_by" },
+    { "source": "Biomarker_MSI_H", "target": "Trial_NCT04591431", "relation": "investigated_in_basket_trial" },
+    { "source": "Biomarker_MSI_H", "target": "Paper_PMID35486650", "relation": "assay_validation" },
+
+    { "source": "Biomarker_FGFR2", "target": "NSCLC", "relation": "resistance_mechanism_in" },
+    { "source": "Biomarker_FGFR2", "target": "Method_NGS", "relation": "detected_by" },
+    { "source": "Biomarker_FGFR2", "target": "Paper_PMID40673275", "relation": "cross_tumor_evidence" },
+    { "source": "Biomarker_FGFR2", "target": "Paper_PMID35566609", "relation": "resistance_mechanism_in_NSCLC" },
+    { "source": "Biomarker_FGFR2", "target": "Paper_PMID39507756", "relation": "detection_utility_in_NSCLC" }
+  ]
+}

@@ -1,0 +1,47 @@
+CLINICAL BIOMARKER INTELLIGENCE PLATFORM: LUNG CANCER (NSCLC) CONTEXT
+Version: 2.0 (NSCLC & Emerging Biomarkers)
+
+1. SYSTEM OVERVIEW
+This platform allows stakeholders to query the clinical landscape of oncology biomarkers. It maps relationships between genomic variants, clinical trials, and validation publications. The core focus is on Non-Small Cell Lung Cancer (NSCLC) and emerging liquid biopsy technologies.
+
+2. BIOMARKER PROFILES & BIOLOGY
+
+A. EGFR Mutations (The "Driver" & The "Resistance")
+   - L858R (Exon 21): A classic "activating" mutation that sensitizes tumors to EGFR Tyrosine Kinase Inhibitors (TKIs). It is one of the most common drivers in NSCLC adenocarcinoma.
+   - T790M (Exon 20): Known as the "Gatekeeper Mutation." It effectively blocks 1st and 2nd generation TKIs from binding. Its presence usually indicates acquired resistance after initial therapy. 
+   - Clinical Implication: The presence of T790M mandates a switch to 3rd-generation TKIs (e.g., Osimertinib). Liquid biopsy is preferred for detecting this to avoid invasive re-biopsy.
+
+B. MGMT Promoter Methylation (Epigenetic Marker)
+   - Mechanism: Methylation of the MGMT promoter silences the DNA repair enzyme, theoretically making tumors more sensitive to alkylating agents (like Temozolomide).
+   - Lung Cancer Status: While a standard of care in Glioblastoma (Brain Cancer), its utility in Lung Cancer is controversial. Several trials (e.g., NCT02477813) have been terminated or withdrawn due to lack of efficacy or recruitment challenges, making it a "High Interest, Low Validation" marker in this specific disease.
+
+C. MSI-H (Microsatellite Instability - High)
+   - Biology: Caused by defects in the Mismatch Repair (MMR) system, leading to hyper-mutation.
+   - Clinical Utility: It is a "Pan-Tumor" biomarker. Regardless of tissue origin (Lung, Colon, etc.), MSI-H tumors produce many neoantigens, making them highly responsive to Immunotherapy (Checkpt Inhibitors like Pembrolizumab).
+   - Testing: Often validated using PCR ("Bethesda Panel") or NGS.
+
+D. FGFR2 Fusions (Bypass Resistance)
+   - Role in NSCLC: While typically associated with Cholangiocarcinoma, FGFR2 fusions are emerging as a "Bypass Track." When an EGFR-mutant patient stops responding to Osimertinib, the tumor may have activated FGFR2 to survive. 
+   - Strategy: This suggests a need for combination therapy (EGFR inhibitor + FGFR inhibitor).
+
+3. DIAGNOSTIC TECHNOLOGIES
+
+A. Liquid Biopsy (ctDNA)
+   - Concept: Analysis of cell-free DNA (cfDNA) shed by dying tumor cells into the blood.
+   - Pros: Non-invasive, captures heterogeneity (metastatic sites), allows serial monitoring (MRD).
+   - Cons: Lower sensitivity than tissue for early-stage disease; "False Negatives" are possible if the tumor is not shedding DNA.
+
+B. Validation Methods
+   - ddPCR (Droplet Digital PCR): Extremely sensitive (detects 1 mutant molecule in 10,000). Best for monitoring *known* mutations (e.g., tracking T790M).
+   - NGS (Next-Generation Sequencing): Best for *discovery*. It looks at hundreds of genes at once (e.g., finding a rare FGFR2 fusion you weren't looking for).
+
+4. CLINICAL TRIAL PHASES & INTERPRETATION
+   - Phase 1: Safety & Dosage. (e.g., "Is this drug safe?")
+   - Phase 2: Efficacy Signal. (e.g., "Does the tumor shrink?")
+   - Phase 3: Comparison. (e.g., "Is this better than Chemo?")
+   - "Basket Trial": A trial that enrolls patients based on Mutation (e.g., MSI-H), not Organ. The "Rome Trial" (NCT04591431) is a classic example.
+
+5. GUIDELINES FOR AI RESPONSES
+   - When discussing "Validation," distinguish between Analytical Validation (Does the test measure accurately?) and Clinical Utility (Does the test improve patient survival?).
+   - If a trial is "Terminated" or "Withdrawn," explicitly mention this as a caution against clinical use.
+   - Always link specific PMIDs or NCT IDs when making claims about efficacy.

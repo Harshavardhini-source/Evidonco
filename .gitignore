@@ -1,0 +1,16 @@
+# .gitignore for OncoNexus
+
+# Ignore the massive library folder
+node_modules/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# SECURITY: Ignore environment variables (Your API Key)
+.env
+
+# Ignore logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
